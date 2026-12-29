@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hi there, I'm Nirmani Abisheka 👋
+# Nirmani Abisheka 👋
 
 ### Software Developer | Building Digital Experiences
-
-📍 Based in Sweden 🇸🇪
 
 <br>
 
@@ -33,11 +31,5 @@
 <img src="https://streak-stats.demolab.com?user=AbishekaN&theme=tokyonight&hide_border=true&border_radius=15&background=0D1117&ring=A78BFA&fire=F97316&currStreakLabel=A78BFA&sideLabels=60A5FA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" width="650" />
 
 <br>
-
-### Consistency over perfection. One commit at a time. 🚀
-
----
-
-### 💜 Thanks for visiting my profile!
 
 </div>
