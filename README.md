@@ -1,6 +1,6 @@
 <div align="center">
 
-# Nirmani Abisheka 👋
+# Nirmani Abisheka 
 
 ### Software Developer | Building Digital Experiences
 
