@@ -1,9 +1,4 @@
 <div align="center">
-
-# Nirmani Abisheka 
-
-### Software Developer | Building Digital Experiences
-
 <br>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Full+Stack+Development;Building+Modern+Web+Applications;Learning+Something+New+Every+Day;Consistency+Over+Perfection" />
